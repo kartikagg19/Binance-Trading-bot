@@ -1,0 +1,3 @@
+2026-02-12 12:46:10,166 - INFO - Request: BTCUSDT SELL LIMIT 0.01 60000.0
+2026-02-12 12:46:10,166 - WARNING - Running in MOCK mode (no API keys)
+2026-02-12 12:46:10,166 - INFO - Mock response: {'orderId': 123456, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': 0.01, 'avgPrice': 60000.0}
